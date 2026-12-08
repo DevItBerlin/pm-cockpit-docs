@@ -1,0 +1,9 @@
+title: PM-Cockpit for Jira
+description: Project management in one Jira app – scheduling, risks, stakeholders, meetings and status reports, with all data in Jira.
+lang: en
+baseurl: /pm-cockpit-docs
+markdown: kramdown
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+exclude: [README.md]

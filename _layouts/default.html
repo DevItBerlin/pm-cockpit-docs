@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="{% if page.lang %}{{ page.lang }}{% else %}en{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="icon" href="{{ '/assets/logo.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="28" height="28">PM-Cockpit</a>
+    <nav>
+      <a href="{{ '/docs' | relative_url }}">Documentation</a>
+      <a href="{{ '/support' | relative_url }}">Support</a>
+      <a href="{{ '/privacy' | relative_url }}">Privacy</a>
+      <a href="{{ '/terms' | relative_url }}">Terms</a>
+    </nav>
+  </header>
+  <main>
+{{ content }}
+  </main>
+  <footer>
+    <a href="{{ '/imprint' | relative_url }}">Impressum / Imprint</a> ·
+    <a href="{{ '/privacy' | relative_url }}">Privacy policy</a> ·
+    <a href="{{ '/terms' | relative_url }}">Terms</a> ·
+    <a href="{{ '/support' | relative_url }}">Support</a>
+  </footer>
+  <script src="{{ '/assets/mail.js' | relative_url }}"></script>
+</body>
+</html>
